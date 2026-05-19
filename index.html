@@ -1,0 +1,799 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dr. Asma Al Mannaei — Healthcare Leader & Innovator</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap"
+        rel="stylesheet" />
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+    <!-- =============================================
+       NAVIGATION
+  ============================================= -->
+    <nav id="navbar">
+        <div class="container">
+            <a href="#hero" class="nav-logo">Dr. Asma<span>.</span></a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about">About</a></li>
+                <li><a href="#expertise">Expertise</a></li>
+                <li><a href="#milestones">Journey</a></li>
+                <li><a href="#initiatives">Initiatives</a></li>
+                <li><a href="#speaking">Speaking</a></li>
+                <li><a href="#committees">Affiliations</a></li>
+                <li><a href="#contact" class="nav-cta"><i class="fa-regular fa-paper-plane"></i> Connect</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- =============================================
+       HERO SECTION
+  ============================================= -->
+    <section id="hero">
+        <div class="hero-left-panel">
+            <div class="hero-left-inner">
+                <div class="hero-tag animate-on-scroll">
+                    <div class="dot"></div>
+                    <span>Abu Dhabi · UAE · Department of Health</span>
+                </div>
+
+                <h1 class="hero-title animate-on-scroll delay-1">
+                    Dr. Asma<br><em>Al Mannaei</em>
+                </h1>
+
+                <p class="hero-subtitle animate-on-scroll delay-2">
+                    Executive Director, Health Life Sciences — architect of Abu Dhabi's healthcare quality
+                    transformation and innovation ecosystem.
+                </p>
+
+                <div class="hero-ctas animate-on-scroll delay-3">
+                    <a href="#about" class="btn-primary">
+                        <i class="fa-solid fa-arrow-down"></i> Explore Profile
+                    </a>
+                    <a href="#contact" class="btn-secondary-hero">
+                        <i class="fa-brands fa-linkedin"></i> Connect
+                    </a>
+                </div>
+
+                <div class="hero-stats animate-on-scroll delay-4">
+                    <div class="hero-stat">
+                        <div class="hero-stat-num">18<span>+</span></div>
+                        <div class="hero-stat-lbl">Years Experience</div>
+                    </div>
+                    <div class="hero-stat-divider"></div>
+                    <div class="hero-stat">
+                        <div class="hero-stat-num">3<span>+</span></div>
+                        <div class="hero-stat-lbl">Landmark Programs</div>
+                    </div>
+                    <div class="hero-stat-divider"></div>
+                    <div class="hero-stat">
+                        <div class="hero-stat-num">50<span>+</span></div>
+                        <div class="hero-stat-lbl">Global Talks</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-right-panel animate-image">
+            <div class="hero-right-bg"></div>
+
+            <div class="hero-right-content">
+                <div class="hero-role-badge">
+                    <i class="fa-solid fa-circle-dot"></i>
+                    Executive Director · Health Life Sciences
+                </div>
+
+                <div class="hero-cred-stack">
+                    <div class="hero-cred-card animate-card-on-scroll delay-1">
+                        <div class="cred-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                        <div class="cred-body">
+                            <div class="cred-title">MBBS — Bachelor of Medicine</div>
+                            <div class="cred-sub">UAE University (UAEU)</div>
+                        </div>
+                        <div class="cred-year">UAEU</div>
+                    </div>
+
+                    <div class="hero-cred-card animate-card-on-scroll delay-2">
+                        <div class="cred-icon"><i class="fa-solid fa-flask"></i></div>
+                        <div class="cred-body">
+                            <div class="cred-title">Master of Public Health</div>
+                            <div class="cred-sub">Johns Hopkins University</div>
+                        </div>
+                        <div class="cred-year">JHU</div>
+                    </div>
+
+                    <div class="hero-cred-card animate-card-on-scroll delay-3">
+                        <div class="cred-icon"><i class="fa-solid fa-landmark"></i></div>
+                        <div class="cred-body">
+                            <div class="cred-title">Executive Leadership</div>
+                            <div class="cred-sub">Harvard Kennedy School</div>
+                        </div>
+                        <div class="cred-year">HKS</div>
+                    </div>
+
+                    <div class="hero-cred-card animate-card-on-scroll delay-4">
+                        <div class="cred-icon"><i class="fa-solid fa-microscope"></i></div>
+                        <div class="cred-body">
+                            <div class="cred-title">Clinical Research Diploma</div>
+                            <div class="cred-sub">Vienna School of Clinical Research</div>
+                        </div>
+                        <div class="cred-year">VSCR</div>
+                    </div>
+                </div>
+
+                <div class="hero-right-stats">
+                    <div class="hero-right-stat">
+                        <i class="fa-solid fa-shield-heart"></i>
+                        <span>JAWDA Quality Framework</span>
+                    </div>
+                    <div class="hero-right-stat">
+                        <i class="fa-solid fa-lightbulb"></i>
+                        <span>Health Tech Hub</span>
+                    </div>
+                    <div class="hero-right-stat">
+                        <i class="fa-solid fa-trophy"></i>
+                        <span>TIP Healthcare Award</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =============================================
+       ABOUT SECTION
+  ============================================= -->
+    <section id="about">
+        <div class="about-bg-text">About</div>
+        <div class="container">
+            <div class="about-left">
+                <p class="section-label animate-on-scroll">Who She Is</p>
+                <h2 class="about-heading animate-on-scroll delay-1">
+                    Transforming<br>Healthcare<br><em>from Within</em>
+                </h2>
+                <p class="about-body animate-on-scroll delay-2">
+                    Dr. Asma Al Mannaei is the Executive Director of the Health Life Sciences Sector at the Department
+                    of Health – Abu Dhabi. With over 18 years of dedicated service, she has been at the forefront of
+                    positioning Abu Dhabi as a global leader in healthcare quality, innovation, and life sciences
+                    research.
+                </p>
+                <p class="about-body animate-on-scroll delay-3">
+                    A visionary leader with a rare blend of clinical grounding and policy mastery, Dr. Al Mannaei has
+                    shaped groundbreaking frameworks, launched award-winning programs, and established innovation
+                    ecosystems that redefine patient care across the UAE and beyond.
+                </p>
+                <div class="about-tags animate-on-scroll delay-4">
+                    <span class="about-tag">Public Health</span>
+                    <span class="about-tag">Healthcare Quality</span>
+                    <span class="about-tag">Research & Innovation</span>
+                    <span class="about-tag">Strategy & Policy</span>
+                    <span class="about-tag">Life Sciences</span>
+                    <span class="about-tag">Medical Tourism</span>
+                    <span class="about-tag">Digital Health</span>
+                </div>
+            </div>
+
+            <div class="about-right">
+                <div class="edu-card animate-card-on-scroll">
+                    <div class="edu-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                    <div>
+                        <div class="edu-degree">MBBS — Bachelor of Medicine</div>
+                        <div class="edu-school">UAE University (UAEU)</div>
+                        <div class="edu-field">Foundation in Clinical Medicine</div>
+                    </div>
+                </div>
+
+                <div class="edu-card animate-card-on-scroll delay-1">
+                    <div class="edu-icon"><i class="fa-solid fa-flask"></i></div>
+                    <div>
+                        <div class="edu-degree">Master of Public Health</div>
+                        <div class="edu-school">Johns Hopkins University</div>
+                        <div class="edu-field">Public Health, Epidemiology & Policy</div>
+                    </div>
+                </div>
+
+                <div class="edu-card animate-card-on-scroll delay-2">
+                    <div class="edu-icon"><i class="fa-solid fa-microscope"></i></div>
+                    <div>
+                        <div class="edu-degree">Clinical Research Diploma</div>
+                        <div class="edu-school">Vienna School of Clinical Research</div>
+                        <div class="edu-field">Advanced Clinical Methodology</div>
+                    </div>
+                </div>
+
+                <div class="edu-card animate-card-on-scroll delay-3">
+                    <div class="edu-icon"><i class="fa-solid fa-landmark"></i></div>
+                    <div>
+                        <div class="edu-degree">Executive Education</div>
+                        <div class="edu-school">Harvard Kennedy School</div>
+                        <div class="edu-field">Advanced Leadership & Management</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =============================================
+       EXPERTISE SECTION
+  ============================================= -->
+    <section id="expertise">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-label animate-on-scroll">Core Competencies</p>
+                <h2 class="display-md animate-on-scroll delay-1">Areas of Expertise</h2>
+                <p class="animate-on-scroll delay-2">Bridging clinical excellence with policy leadership, research
+                    acceleration, and system-wide transformation.</p>
+            </div>
+
+            <div class="expertise-grid">
+                <div class="expertise-card animate-card-on-scroll">
+                    <div class="expertise-card-icon"><i class="fa-solid fa-shield-heart"></i></div>
+                    <div class="expertise-card-num">01</div>
+                    <h3>Healthcare Quality</h3>
+                    <p>Designing and implementing quality frameworks including the JAWDA program — a landmark initiative
+                        that elevated Abu Dhabi's healthcare standards to world-class benchmarks.</p>
+                </div>
+
+                <div class="expertise-card animate-card-on-scroll delay-1">
+                    <div class="expertise-card-icon"><i class="fa-solid fa-lightbulb"></i></div>
+                    <div class="expertise-card-num">02</div>
+                    <h3>Research & Innovation</h3>
+                    <p>Leading adoption of novel medications, revolutionary treatments, and cutting-edge technologies
+                        through Abu Dhabi's Research and Innovation Centre.</p>
+                </div>
+
+                <div class="expertise-card animate-card-on-scroll delay-2">
+                    <div class="expertise-card-icon"><i class="fa-solid fa-chart-line"></i></div>
+                    <div class="expertise-card-num">03</div>
+                    <h3>Strategy & Policy</h3>
+                    <p>Directing strategic planning, healthcare capacity, financial systems review, and regulatory
+                        policy alignment across government entities and stakeholders.</p>
+                </div>
+
+                <div class="expertise-card animate-card-on-scroll delay-1">
+                    <div class="expertise-card-icon"><i class="fa-solid fa-dna"></i></div>
+                    <div class="expertise-card-num">04</div>
+                    <h3>Life Sciences</h3>
+                    <p>Accelerating the healthcare life sciences ecosystem — from precision medicine and genomics to
+                        drug discovery, biotechnology, and advanced therapies.</p>
+                </div>
+
+                <div class="expertise-card animate-card-on-scroll delay-2">
+                    <div class="expertise-card-icon"><i class="fa-solid fa-globe"></i></div>
+                    <div class="expertise-card-num">05</div>
+                    <h3>Medical Tourism</h3>
+                    <p>Strengthening Abu Dhabi's position as a global medical tourism destination through quality
+                        assurance, international benchmarking, and industry partnerships.</p>
+                </div>
+
+                <div class="expertise-card animate-card-on-scroll delay-3">
+                    <div class="expertise-card-icon"><i class="fa-solid fa-microchip"></i></div>
+                    <div class="expertise-card-num">06</div>
+                    <h3>Digital Health</h3>
+                    <p>Championing digital transformation in healthcare — from electronic health records to AI-driven
+                        diagnostics, telehealth, and smart health infrastructure.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =============================================
+       MILESTONES / TIMELINE SECTION
+  ============================================= -->
+    <section id="milestones">
+        <div class="container">
+            <div class="milestones-inner">
+                <div class="milestones-left">
+                    <p class="section-label animate-on-scroll">Career Journey</p>
+                    <h2 class="display-md animate-on-scroll delay-1">Over Two Decades of<br><em
+                            style="font-style:italic; color:var(--color-gold-dark)">Impact</em></h2>
+                    <div class="divider animate-on-scroll delay-2"></div>
+                    <p class="animate-on-scroll delay-3">
+                        From clinical foundations to executive leadership, Dr. Al Mannaei's journey reflects a
+                        relentless commitment to advancing healthcare for millions across the UAE and the world.
+                    </p>
+                </div>
+
+                <div class="timeline">
+                    <div class="timeline-item animate-on-scroll">
+                        <div class="timeline-year">2024–<br>Now</div>
+                        <div class="timeline-content">
+                            <div class="org">Department of Health – Abu Dhabi</div>
+                            <h3>Executive Director, Health Life Sciences Sector</h3>
+                            <p>Leading the overarching strategy for health life sciences in Abu Dhabi, fostering
+                                cross-sector partnerships, and advancing Abu Dhabi's position as a global life sciences
+                                hub.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item animate-on-scroll delay-1">
+                        <div class="timeline-year">2020–<br>2024</div>
+                        <div class="timeline-content">
+                            <div class="org">Department of Health – Abu Dhabi</div>
+                            <h3>Executive Director, Research & Innovation Centre</h3>
+                            <p>Accelerated healthcare research adoption, evaluated new drugs and technologies, and built
+                                a thriving innovation ecosystem enabling novel treatments across the Emirates.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item animate-on-scroll delay-2">
+                        <div class="timeline-year">2014–<br>2020</div>
+                        <div class="timeline-content">
+                            <div class="org">Department of Health – Abu Dhabi</div>
+                            <h3>Director, Healthcare Quality Division</h3>
+                            <p>Launched the JAWDA quality framework in 2014, the TIP in Healthcare Award in 2018, and
+                                the Health Tech Hub in 2019, transforming quality standards across all providers.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item animate-on-scroll delay-3">
+                        <div class="timeline-year">Early<br>Career</div>
+                        <div class="timeline-content">
+                            <div class="org">Department of Health – Abu Dhabi</div>
+                            <h3>Director of Strategy</h3>
+                            <p>Led strategic planning, capacity planning, healthcare financial systems review, policy
+                                development, regulatory frameworks, and publication of health statistics.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =============================================
+       IMPACT / STATS SECTION
+  ============================================= -->
+    <section id="impact">
+        <div class="impact-bg"></div>
+        <div class="container">
+            <div class="impact-header">
+                <p class="section-label animate-on-scroll">By the Numbers</p>
+                <h2 class="display-md animate-on-scroll delay-1">Measurable <em>Impact</em></h2>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-card animate-card-on-scroll">
+                    <div class="stat-number">18<span>+</span></div>
+                    <div class="stat-label">Years at the<br>Department of Health</div>
+                </div>
+                <div class="stat-card animate-card-on-scroll delay-1">
+                    <div class="stat-number">3</div>
+                    <div class="stat-label">Landmark Healthcare<br>Programs Launched</div>
+                </div>
+                <div class="stat-card animate-card-on-scroll delay-2">
+                    <div class="stat-number">50<span>+</span></div>
+                    <div class="stat-label">Global Conferences<br>&amp; Keynotes</div>
+                </div>
+                <div class="stat-card animate-card-on-scroll delay-3">
+                    <div class="stat-number">10<span>+</span></div>
+                    <div class="stat-label">Committees Chaired<br>or Served</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =============================================
+       INITIATIVES SECTION
+  ============================================= -->
+    <section id="initiatives">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-label animate-on-scroll">Landmark Work</p>
+                <h2 class="display-md animate-on-scroll delay-1">Key Initiatives</h2>
+                <p class="animate-on-scroll delay-2">Programs and platforms that have redefined the healthcare landscape
+                    in Abu Dhabi and the UAE.</p>
+            </div>
+
+            <div class="initiatives-grid">
+                <div class="initiative-card dark animate-card-on-scroll">
+                    <div class="initiative-year">Launched 2014</div>
+                    <h3>JAWDA Quality Framework</h3>
+                    <p>Abu Dhabi's comprehensive healthcare quality monitoring framework built on four pillars: patient
+                        safety, timeliness of delivery, effectiveness of care, and patient centricity — setting a new
+                        regional standard.</p>
+                    <div class="initiative-icon"><i class="fa-solid fa-shield-heart"></i></div>
+                </div>
+
+                <div class="initiative-card light animate-card-on-scroll delay-1">
+                    <div class="initiative-year">Launched 2018</div>
+                    <h3>TIP in Healthcare Award</h3>
+                    <p>A pioneering award linking healthcare research with industry in partnership with the Department
+                        of Economic Development, fostering a culture of innovation and clinical translation across the
+                        sector.</p>
+                    <div class="initiative-icon"><i class="fa-solid fa-trophy"></i></div>
+                </div>
+
+                <div class="initiative-card accent animate-card-on-scroll delay-2">
+                    <div class="initiative-year">Established 2019</div>
+                    <h3>Health Tech Hub</h3>
+                    <p>The region's first health innovation hub, co-developed with Abu Dhabi Global Market,
+                        Plug&amp;Play, and Mubadala — incubating novel medications, technologies, and revolutionary
+                        treatments.</p>
+                    <div class="initiative-icon"><i class="fa-solid fa-microchip"></i></div>
+                </div>
+
+                <div class="initiative-card gold animate-card-on-scroll delay-3">
+                    <div class="initiative-year">Annual Global Platform</div>
+                    <h3>Abu Dhabi Global Healthcare Week</h3>
+                    <p>A year-long, borderless initiative designed to bring global leaders together to address
+                        healthcare challenges — with Dr. Al Mannaei serving as a founding architect and innovation
+                        awards jury chair.</p>
+                    <div class="initiative-icon"><i class="fa-solid fa-globe"></i></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =============================================
+       SPEAKING SECTION
+  ============================================= -->
+    <section id="speaking">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-label animate-on-scroll">Global Thought Leadership</p>
+                <h2 class="display-md animate-on-scroll delay-1">Speaking Engagements</h2>
+                <p class="animate-on-scroll delay-2">Representing Abu Dhabi and the UAE at the world's most prestigious
+                    healthcare forums and summits.</p>
+            </div>
+
+            <div class="speaking-grid">
+                <div class="speaking-card animate-on-scroll">
+                    <div class="speaking-card-header">
+                        <span class="speaking-type">Keynote</span>
+                        <span class="speaking-year">2025</span>
+                    </div>
+                    <h3>Forbes Middle East Healthcare Summit</h3>
+                    <p>Sharing insights on healthcare transformation strategies and Abu Dhabi's vision for becoming a
+                        global life sciences powerhouse.</p>
+                    <div class="speaking-card-footer">
+                        <i class="fa-solid fa-location-dot"></i> UAE
+                    </div>
+                </div>
+
+                <div class="speaking-card animate-on-scroll delay-1">
+                    <div class="speaking-card-header">
+                        <span class="speaking-type">Panel</span>
+                        <span class="speaking-year">2025</span>
+                    </div>
+                    <h3>ADGHW Innovation Awards Jury</h3>
+                    <p>Chaired the expert evaluation panel for the $200,000 Abu Dhabi Global Health Week Innovation
+                        Awards, assessing prenatal gene editing and robotic organ transplantation breakthroughs.</p>
+                    <div class="speaking-card-footer">
+                        <i class="fa-solid fa-location-dot"></i> Abu Dhabi, UAE
+                    </div>
+                </div>
+
+                <div class="speaking-card animate-on-scroll delay-2">
+                    <div class="speaking-card-header">
+                        <span class="speaking-type">Speaker</span>
+                        <span class="speaking-year">2024</span>
+                    </div>
+                    <h3>BIO International Convention</h3>
+                    <p>Featured speaker on accelerating healthcare research adoption and Abu Dhabi's growing role in the
+                        global biotechnology ecosystem.</p>
+                    <div class="speaking-card-footer">
+                        <i class="fa-solid fa-location-dot"></i> San Diego, USA
+                    </div>
+                </div>
+
+                <div class="speaking-card animate-on-scroll">
+                    <div class="speaking-card-header">
+                        <span class="speaking-type">Speaker</span>
+                        <span class="speaking-year">2024</span>
+                    </div>
+                    <h3>Abu Dhabi Global Healthcare Week</h3>
+                    <p>Spoke on Abu Dhabi's blueprint for fostering cross-sector partnerships and addressing global
+                        health challenges through innovation and collaboration.</p>
+                    <div class="speaking-card-footer">
+                        <i class="fa-solid fa-location-dot"></i> Abu Dhabi, UAE
+                    </div>
+                </div>
+
+                <div class="speaking-card animate-on-scroll delay-1">
+                    <div class="speaking-card-header">
+                        <span class="speaking-type">Speaker</span>
+                        <span class="speaking-year">2023</span>
+                    </div>
+                    <h3>MedHealth Abu Dhabi</h3>
+                    <p>Arab Hospitals Federation Annual Forum — addressing the evolution of healthcare quality systems
+                        and patient-centred transformation strategies in the Gulf region.</p>
+                    <div class="speaking-card-footer">
+                        <i class="fa-solid fa-location-dot"></i> Abu Dhabi, UAE
+                    </div>
+                </div>
+
+                <div class="speaking-card animate-on-scroll delay-2">
+                    <div class="speaking-card-header">
+                        <span class="speaking-type">Speaker</span>
+                        <span class="speaking-year">2019</span>
+                    </div>
+                    <h3>MBRF Knowledge Summit</h3>
+                    <p>Presented at Mohammed Bin Rashid Al Maktoum Foundation on the future of healthcare quality,
+                        innovation, and the JAWDA program's systemic impact.</p>
+                    <div class="speaking-card-footer">
+                        <i class="fa-solid fa-location-dot"></i> Dubai, UAE
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =============================================
+       COMMITTEES / AFFILIATIONS SECTION
+  ============================================= -->
+    <section id="committees">
+        <div class="container">
+            <div class="committees-inner">
+                <div>
+                    <div class="committees-heading">
+                        <p class="section-label animate-on-scroll">Leadership Roles</p>
+                        <h2 class="display-md animate-on-scroll delay-1" style="color:var(--color-dark)">Committees
+                            &amp; Task Forces</h2>
+                        <div class="divider animate-on-scroll delay-2"></div>
+                    </div>
+
+                    <div class="committee-list">
+                        <div class="committee-item animate-on-scroll">
+                            <div class="committee-dot"></div>
+                            <div>
+                                <p>Chair — Abu Dhabi Health Research &amp; Technology Committee</p>
+                                <span>Active</span>
+                            </div>
+                        </div>
+                        <div class="committee-item animate-on-scroll delay-1">
+                            <div class="committee-dot"></div>
+                            <div>
+                                <p>Member — Global Commission on Evidence</p>
+                                <span>Independent international panel for evidence-based decision making</span>
+                            </div>
+                        </div>
+                        <div class="committee-item animate-on-scroll delay-2">
+                            <div class="committee-dot"></div>
+                            <div>
+                                <p>Board Member — National Rehabilitation Centre, UAE</p>
+                                <span>Active</span>
+                            </div>
+                        </div>
+                        <div class="committee-item animate-on-scroll delay-3">
+                            <div class="committee-dot"></div>
+                            <div>
+                                <p>Chair — DOH Licensing Committee</p>
+                                <span>2018 – Present</span>
+                            </div>
+                        </div>
+                        <div class="committee-item animate-on-scroll">
+                            <div class="committee-dot"></div>
+                            <div>
+                                <p>Chair — DOH Disciplinary Committee</p>
+                                <span>2014 – 2017</span>
+                            </div>
+                        </div>
+                        <div class="committee-item animate-on-scroll delay-1">
+                            <div class="committee-dot"></div>
+                            <div>
+                                <p>Member — Abu Dhabi Strategic Population &amp; Demographic Committee</p>
+                                <span>Active</span>
+                            </div>
+                        </div>
+                        <div class="committee-item animate-on-scroll delay-2">
+                            <div class="committee-dot"></div>
+                            <div>
+                                <p>Chair — DOH Digital Transformation Taskforce</p>
+                                <span>2016 – 2017</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="affiliations-right">
+                    <div class="affiliation-group animate-on-scroll">
+                        <h4>Institutional Partners</h4>
+                        <div class="affiliation-logos">
+                            <div class="affiliation-logo-card">
+                                <i class="fa-solid fa-building-columns"></i>
+                                Johns Hopkins University
+                            </div>
+                            <div class="affiliation-logo-card">
+                                <i class="fa-solid fa-landmark"></i>
+                                Harvard Kennedy School
+                            </div>
+                            <div class="affiliation-logo-card">
+                                <i class="fa-solid fa-flask-vial"></i>
+                                Vienna School of Clinical Research
+                            </div>
+                            <div class="affiliation-logo-card">
+                                <i class="fa-solid fa-graduation-cap"></i>
+                                UAE University (UAEU)
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="affiliation-group animate-on-scroll delay-1">
+                        <h4>Industry Partners</h4>
+                        <div class="affiliation-logos">
+                            <div class="affiliation-logo-card">
+                                <i class="fa-solid fa-plug"></i>
+                                Plug &amp; Play Tech Center
+                            </div>
+                            <div class="affiliation-logo-card">
+                                <i class="fa-solid fa-coins"></i>
+                                Mubadala Investment
+                            </div>
+                            <div class="affiliation-logo-card">
+                                <i class="fa-solid fa-city"></i>
+                                Abu Dhabi Global Market
+                            </div>
+                            <div class="affiliation-logo-card">
+                                <i class="fa-solid fa-briefcase"></i>
+                                Dept. of Economic Dev.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="affiliation-group animate-on-scroll delay-2">
+                        <h4>Global Memberships</h4>
+                        <div class="affiliation-logos">
+                            <div class="affiliation-logo-card">
+                                <i class="fa-solid fa-earth-americas"></i>
+                                McMaster Forum — Evidence Commission
+                            </div>
+                            <div class="affiliation-logo-card">
+                                <i class="fa-solid fa-dna"></i>
+                                BIO International Convention
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =============================================
+       CONTACT SECTION
+  ============================================= -->
+    <section id="contact">
+        <div class="contact-bg"></div>
+        <div class="container">
+            <div class="contact-inner">
+                <div class="contact-left">
+                    <p class="section-label animate-on-scroll">Get in Touch</p>
+                    <h2 class="contact-heading animate-on-scroll delay-1">
+                        Let's Build a<br><em>Healthier Future</em><br>Together
+                    </h2>
+                    <p class="contact-body animate-on-scroll delay-2">
+                        Whether you're a global health leader, a researcher, an innovator, or an institution seeking
+                        collaboration — Dr. Al Mannaei welcomes meaningful conversations on healthcare's most pressing
+                        challenges.
+                    </p>
+
+                    <div class="contact-links">
+                        <a href="https://www.linkedin.com/in/dr-asma-al-mannaei-05863721/" target="_blank"
+                            class="contact-link animate-on-scroll delay-3">
+                            <div class="contact-link-icon"><i class="fa-brands fa-linkedin-in"></i></div>
+                            <span>LinkedIn Profile</span>
+                        </a>
+                        <a href="https://www.doh.gov.ae/en/about-doh/leadership" target="_blank"
+                            class="contact-link animate-on-scroll delay-4">
+                            <div class="contact-link-icon"><i class="fa-solid fa-building-columns"></i></div>
+                            <span>Department of Health – Abu Dhabi</span>
+                        </a>
+                        <a href="#" class="contact-link animate-on-scroll">
+                            <div class="contact-link-icon"><i class="fa-solid fa-location-dot"></i></div>
+                            <span>Abu Dhabi, United Arab Emirates</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contact-right animate-on-scroll delay-2">
+                    <form class="contact-form" onsubmit="return false;">
+                        <div style="display:grid; grid-template-columns:1fr 1fr; gap:16px;">
+                            <input type="text" placeholder="Your Name" />
+                            <input type="email" placeholder="Email Address" />
+                        </div>
+                        <input type="text" placeholder="Organization / Institution" />
+                        <input type="text" placeholder="Subject" />
+                        <textarea placeholder="Your message…"></textarea>
+                        <button type="submit" class="btn-form">
+                            <i class="fa-regular fa-paper-plane"></i> &nbsp;Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =============================================
+       FOOTER
+  ============================================= -->
+    <footer>
+        <div class="container">
+            <div class="footer-logo">Dr. Asma<span>.</span></div>
+            <div class="footer-copy">&copy; 2025 Dr. Asma Al Mannaei · Abu Dhabi, UAE</div>
+            <div class="footer-socials">
+                <a href="https://www.linkedin.com/in/dr-asma-al-mannaei-05863721/" target="_blank" class="footer-social"
+                    title="LinkedIn">
+                    <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+                <a href="https://www.doh.gov.ae" target="_blank" class="footer-social" title="DoH Abu Dhabi">
+                    <i class="fa-solid fa-globe"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- =============================================
+       JAVASCRIPT
+  ============================================= -->
+    <script>
+        // ---- Navbar scroll effect ----
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            navbar.classList.toggle('scrolled', window.scrollY > 40);
+        });
+
+        // ---- Mobile menu toggle ----
+        function toggleMenu() {
+            const links = document.getElementById('navLinks');
+            links.classList.toggle('open');
+        }
+
+        // Close menu on link click
+        document.querySelectorAll('#navLinks a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('navLinks').classList.remove('open');
+            });
+        });
+
+        // ---- Scroll Animations ----
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('in-view');
+                } else {
+                    entry.target.classList.remove('in-view');
+                }
+            });
+        }, { threshold: 0.15 });
+
+        document.querySelectorAll(
+            '.animate-on-scroll, .animate-card-on-scroll, .animate-image, .animate-left, .animate-right'
+        ).forEach(el => observer.observe(el));
+
+        // ---- Active nav link on scroll ----
+        const sections = document.querySelectorAll('section[id]');
+        const navLinks = document.querySelectorAll('.nav-links a:not(.nav-cta)');
+
+        const navObserver = new IntersectionObserver(entries => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    navLinks.forEach(link => {
+                        link.style.color = '';
+                        if (link.getAttribute('href') === '#' + entry.target.id) {
+                            link.style.color = 'var(--color-dark)';
+                        }
+                    });
+                }
+            });
+        }, { threshold: 0.4 });
+
+        sections.forEach(sec => navObserver.observe(sec));
+    </script>
+</body>
+
+</html>
